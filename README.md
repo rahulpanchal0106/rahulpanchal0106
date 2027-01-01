@@ -46,9 +46,9 @@
     <td align="center" width="130">
       <a href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/pull/4484"><img src="https://api.iconify.design/octicon/git-merge-16.svg?color=%238250df" width="18" alt="merged"/></a><br/>
       <sub>16 Dec 2026</sub><br/>
-      <!-- Not in a release yet (merged after v61.0.0). After the next release, add this and remove this comment:
-      <img src="https://img.shields.io/badge/released%20in-v61.1.0-blue?style=flat-square" alt="released in v61.1.0"/>
-      -->
+      <a href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/releases/tag/v62.0.0">
+      <img src="https://img.shields.io/badge/released%20in-v62.1.0-blue?style=flat-square" alt="released in v62.0.0"/>
+      </a>
     </td>
   </tr>
   <tr>
@@ -65,7 +65,9 @@
     <td align="center" width="130">
       <a href="https://github.com/antonbabenko/pre-commit-terraform/pull/1039"><img src="https://api.iconify.design/octicon/git-merge-16.svg?color=%238250df" width="18" alt="merged"/></a><br/>
       <sub>10 Dec 2026</sub><br/>
+      <a href="https://github.com/antonbabenko/pre-commit-terraform/releases/tag/v1.110.0">
       <img src="https://img.shields.io/badge/released%20in-v1.110.0-blue?style=flat-square" alt="released in v1.110.0"/>
+      </a>
     </td>
   </tr>
   <tr>
@@ -82,7 +84,9 @@
     <td align="center" width="130">
       <a href="https://github.com/antonbabenko/pre-commit-terraform/pull/1037"><img src="https://api.iconify.design/octicon/git-merge-16.svg?color=%238250df" width="18" alt="merged"/></a><br/>
       <sub>3 Dec 2026</sub><br/>
+      <a href="https://github.com/antonbabenko/pre-commit-terraform/releases/tag/v1.109.6">
       <img src="https://img.shields.io/badge/released%20in-v1.109.6-blue?style=flat-square" alt="released in v1.109.6"/>
+      </a>
     </td>
   </tr>
 </table>
