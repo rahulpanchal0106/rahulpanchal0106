@@ -47,7 +47,7 @@
       <a href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/pull/4484"><img src="https://api.iconify.design/octicon/git-merge-16.svg?color=%238250df" width="18" alt="merged"/></a><br/>
       <sub>16 Dec 2026</sub><br/>
       <a href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/releases/tag/v62.0.0">
-      <img src="https://img.shields.io/badge/released%20in-v62.1.0-blue?style=flat-square" alt="released in v62.0.0"/>
+      <img src="https://img.shields.io/badge/released%20in-v62.0.0-blue?style=flat-square" alt="released in v62.0.0"/>
       </a>
     </td>
   </tr>
